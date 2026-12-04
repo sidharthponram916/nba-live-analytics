@@ -16,14 +16,13 @@ web/             React dashboard
 scripts/         local infra helpers
 ```
 
-## Local services (no Docker)
+## Set Up
 
 - Kafka 4.4 (KRaft, single node): `./scripts/kafka-install.sh` once, then `./scripts/kafka-start.sh` (listens on `localhost:9092`).
   To wipe all topics and offsets, stop Kafka and run `./scripts/kafka-reset.sh`.
 - Postgres: `brew services start postgresql@14`
 - Redis: built from source into `.tools/redis-stable` (`.tools/redis-stable/src/redis-server`)
 
-Requires Java 17+ for Kafka.
 
 ## Getting game data
 
