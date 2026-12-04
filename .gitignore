@@ -1,0 +1,9 @@
+.tools/
+.data/
+data/raw/
+node_modules/
+*.env
+.env*
+.venv/
+data/games/
+web/dist/

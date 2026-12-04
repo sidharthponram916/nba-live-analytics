@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/format.ts","./src/main.tsx","./src/types.ts","./src/uselivegames.ts","./src/components/gamedetail.tsx","./src/components/gameflow.tsx","./src/components/scoreboard.tsx","./vite.config.ts"],"version":"5.8.3"}
